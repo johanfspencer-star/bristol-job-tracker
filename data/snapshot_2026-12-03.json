@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-03",
+  "locations": {
+    "Bristol": {
+      "where": "Bristol",
+      "total_vacancies": 9991,
+      "by_category": {
+        "accounting-finance-jobs": 295,
+        "it-jobs": 984,
+        "sales-jobs": 555,
+        "customer-services-jobs": 113,
+        "engineering-jobs": 1790,
+        "hr-jobs": 104,
+        "healthcare-nursing-jobs": 600,
+        "hospitality-catering-jobs": 521,
+        "pr-advertising-marketing-jobs": 70,
+        "logistics-warehouse-jobs": 903,
+        "teaching-jobs": 853,
+        "trade-construction-jobs": 787,
+        "admin-jobs": 215,
+        "legal-jobs": 197,
+        "creative-design-jobs": 26,
+        "graduate-jobs": 170,
+        "retail-jobs": 199,
+        "consultancy-jobs": 227,
+        "manufacturing-jobs": 94,
+        "scientific-qa-jobs": 48,
+        "social-work-jobs": 290,
+        "travel-jobs": 290,
+        "energy-oil-gas-jobs": 23,
+        "property-jobs": 40,
+        "charity-voluntary-jobs": 13,
+        "domestic-help-cleaning-jobs": 311,
+        "maintenance-jobs": 73,
+        "part-time-jobs": 197,
+        "other-general-jobs": 3,
+        "unknown": 0
+      },
+      "salary_histogram": {
+        "50000": 674,
+        "30000": 1601,
+        "20000": 1445,
+        "40000": 1064,
+        "10000": 120,
+        "60000": 417,
+        "70000": 715
+      },
+      "top_companies": [
+        {
+          "count": 147,
+          "canonical_name": "AECOM",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "count": 120,
+          "canonical_name": "Just Eat",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "count": 108,
+          "canonical_name": "Appen",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 100,
+          "canonical_name": "Stantec"
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 88,
+          "canonical_name": "Amentum"
+        }
+      ]
+    },
+    "South West": {
+      "where": "South West England",
+      "total_vacancies": 49336,
+      "by_category": {
+        "accounting-finance-jobs": 1139,
+        "it-jobs": 2544,
+        "sales-jobs": 2137,
+        "customer-services-jobs": 672,
+        "engineering-jobs": 6542,
+        "hr-jobs": 341,
+        "healthcare-nursing-jobs": 3362,
+        "hospitality-catering-jobs": 3022,
+        "pr-advertising-marketing-jobs": 236,
+        "logistics-warehouse-jobs": 3574,
+        "teaching-jobs": 4096,
+        "trade-construction-jobs": 2921,
+        "admin-jobs": 1005,
+        "legal-jobs": 688,
+        "creative-design-jobs": 76,
+        "graduate-jobs": 425,
+        "retail-jobs": 1334,
+        "consultancy-jobs": 401,
+        "manufacturing-jobs": 949,
+        "scientific-qa-jobs": 270,
+        "social-work-jobs": 2589,
+        "travel-jobs": 6148,
+        "energy-oil-gas-jobs": 123,
+        "property-jobs": 163,
+        "charity-voluntary-jobs": 48,
+        "domestic-help-cleaning-jobs": 1993,
+        "maintenance-jobs": 365,
+        "part-time-jobs": 2160,
+        "other-general-jobs": 13,
+        "unknown": 0
+      },
+      "salary_histogram": {
+        "20000": 7559,
+        "30000": 7647,
+        "50000": 2688,
+        "60000": 1645,
+        "10000": 823,
+        "70000": 2380,
+        "40000": 4568
+      },
+      "top_companies": [
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 1335,
+          "canonical_name": "Just Eat"
+        },
+        {
+          "canonical_name": "Barchester Healthcare",
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 343
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 249,
+          "canonical_name": "AECOM"
+        },
+        {
+          "canonical_name": "RAC",
+          "count": 237,
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "count": 212,
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "Tesco"
+        }
+      ]
+    }
+  }
+}
