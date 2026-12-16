@@ -3,71 +3,71 @@
   "locations": {
     "Bristol": {
       "where": "Bristol",
-      "total_vacancies": 8705,
+      "total_vacancies": 8636,
       "by_category": {
-        "accounting-finance-jobs": 244,
-        "it-jobs": 798,
-        "sales-jobs": 446,
-        "customer-services-jobs": 93,
-        "engineering-jobs": 1671,
-        "hr-jobs": 86,
-        "healthcare-nursing-jobs": 466,
-        "hospitality-catering-jobs": 337,
+        "accounting-finance-jobs": 242,
+        "it-jobs": 804,
+        "sales-jobs": 450,
+        "customer-services-jobs": 95,
+        "engineering-jobs": 1657,
+        "hr-jobs": 84,
+        "healthcare-nursing-jobs": 470,
+        "hospitality-catering-jobs": 338,
         "pr-advertising-marketing-jobs": 49,
-        "logistics-warehouse-jobs": 551,
-        "teaching-jobs": 878,
-        "trade-construction-jobs": 741,
-        "admin-jobs": 161,
-        "legal-jobs": 154,
+        "logistics-warehouse-jobs": 505,
+        "teaching-jobs": 872,
+        "trade-construction-jobs": 735,
+        "admin-jobs": 163,
+        "legal-jobs": 152,
         "creative-design-jobs": 22,
-        "graduate-jobs": 118,
+        "graduate-jobs": 112,
         "retail-jobs": 138,
-        "consultancy-jobs": 193,
-        "manufacturing-jobs": 74,
+        "consultancy-jobs": 198,
+        "manufacturing-jobs": 75,
         "scientific-qa-jobs": 44,
-        "social-work-jobs": 239,
-        "travel-jobs": 276,
+        "social-work-jobs": 237,
+        "travel-jobs": 273,
         "energy-oil-gas-jobs": 19,
-        "property-jobs": 30,
-        "charity-voluntary-jobs": 6,
-        "domestic-help-cleaning-jobs": 646,
-        "maintenance-jobs": 67,
-        "part-time-jobs": 152,
+        "property-jobs": 31,
+        "charity-voluntary-jobs": 7,
+        "domestic-help-cleaning-jobs": 641,
+        "maintenance-jobs": 71,
+        "part-time-jobs": 146,
         "other-general-jobs": 6,
         "unknown": 0
       },
       "salary_histogram": {
-        "10000": 86,
-        "20000": 1203,
-        "30000": 1664,
-        "50000": 534,
-        "40000": 857,
-        "70000": 577,
-        "60000": 357
+        "20000": 1206,
+        "60000": 353,
+        "10000": 83,
+        "40000": 846,
+        "30000": 1650,
+        "50000": 536,
+        "70000": 581
       },
       "top_companies": [
         {
-          "canonical_name": "AECOM",
-          "count": 155,
-          "__CLASS__": "Adzuna::API::Response::Company"
+          "count": 156,
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "AECOM"
         },
         {
           "canonical_name": "Appen",
-          "count": 108,
-          "__CLASS__": "Adzuna::API::Response::Company"
-        },
-        {
-          "count": 98,
           "__CLASS__": "Adzuna::API::Response::Company",
-          "canonical_name": "Stantec"
+          "count": 108
         },
         {
-          "count": 80,
           "__CLASS__": "Adzuna::API::Response::Company",
-          "canonical_name": "Jacobs"
+          "canonical_name": "Stantec",
+          "count": 98
         },
         {
-          "count": 73,
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "Jacobs",
+          "count": 84
+        },
+        {
+          "count": 66,
           "__CLASS__": "Adzuna::API::Response::Company",
           "canonical_name": "Amentum"
         }
@@ -75,73 +75,73 @@
     },
     "South West": {
       "where": "South West England",
-      "total_vacancies": 45055,
+      "total_vacancies": 44193,
       "by_category": {
-        "accounting-finance-jobs": 950,
-        "it-jobs": 2142,
-        "sales-jobs": 1533,
-        "customer-services-jobs": 479,
-        "engineering-jobs": 5739,
-        "hr-jobs": 258,
-        "healthcare-nursing-jobs": 2581,
-        "hospitality-catering-jobs": 2023,
-        "pr-advertising-marketing-jobs": 205,
-        "logistics-warehouse-jobs": 2442,
-        "teaching-jobs": 4106,
-        "trade-construction-jobs": 2597,
-        "admin-jobs": 807,
-        "legal-jobs": 612,
+        "accounting-finance-jobs": 936,
+        "it-jobs": 2172,
+        "sales-jobs": 1520,
+        "customer-services-jobs": 489,
+        "engineering-jobs": 5624,
+        "hr-jobs": 252,
+        "healthcare-nursing-jobs": 2630,
+        "hospitality-catering-jobs": 2017,
+        "pr-advertising-marketing-jobs": 209,
+        "logistics-warehouse-jobs": 2039,
+        "teaching-jobs": 4068,
+        "trade-construction-jobs": 2550,
+        "admin-jobs": 801,
+        "legal-jobs": 605,
         "creative-design-jobs": 65,
-        "graduate-jobs": 304,
-        "retail-jobs": 821,
-        "consultancy-jobs": 343,
-        "manufacturing-jobs": 764,
+        "graduate-jobs": 301,
+        "retail-jobs": 806,
+        "consultancy-jobs": 353,
+        "manufacturing-jobs": 756,
         "scientific-qa-jobs": 246,
-        "social-work-jobs": 2144,
-        "travel-jobs": 5945,
-        "energy-oil-gas-jobs": 78,
-        "property-jobs": 134,
-        "charity-voluntary-jobs": 40,
-        "domestic-help-cleaning-jobs": 5313,
-        "maintenance-jobs": 363,
-        "part-time-jobs": 2000,
-        "other-general-jobs": 21,
+        "social-work-jobs": 2136,
+        "travel-jobs": 5786,
+        "energy-oil-gas-jobs": 73,
+        "property-jobs": 133,
+        "charity-voluntary-jobs": 42,
+        "domestic-help-cleaning-jobs": 5301,
+        "maintenance-jobs": 365,
+        "part-time-jobs": 1898,
+        "other-general-jobs": 20,
         "unknown": 0
       },
       "salary_histogram": {
-        "50000": 2189,
-        "60000": 1458,
-        "20000": 5806,
-        "40000": 3738,
-        "10000": 575,
-        "30000": 9999,
-        "70000": 2036
+        "10000": 574,
+        "30000": 9954,
+        "50000": 2177,
+        "70000": 2020,
+        "20000": 5782,
+        "60000": 1449,
+        "40000": 3709
       },
       "top_companies": [
         {
-          "canonical_name": "Just Eat",
-          "count": 739,
+          "count": 263,
+          "canonical_name": "AECOM",
           "__CLASS__": "Adzuna::API::Response::Company"
         },
         {
+          "count": 201,
           "__CLASS__": "Adzuna::API::Response::Company",
-          "count": 258,
-          "canonical_name": "AECOM"
-        },
-        {
-          "__CLASS__": "Adzuna::API::Response::Company",
-          "count": 221,
-          "canonical_name": "RAC"
-        },
-        {
-          "canonical_name": "Stantec",
-          "__CLASS__": "Adzuna::API::Response::Company",
-          "count": 201
+          "canonical_name": "Stantec"
         },
         {
           "canonical_name": "Appen",
-          "count": 168,
-          "__CLASS__": "Adzuna::API::Response::Company"
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 168
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "RAC",
+          "count": 164
+        },
+        {
+          "canonical_name": "Superprof",
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 145
         }
       ]
     }
