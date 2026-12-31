@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-31",
+  "locations": {
+    "Bristol": {
+      "where": "Bristol",
+      "total_vacancies": 7810,
+      "by_category": {
+        "accounting-finance-jobs": 250,
+        "it-jobs": 856,
+        "sales-jobs": 500,
+        "customer-services-jobs": 99,
+        "engineering-jobs": 1622,
+        "hr-jobs": 72,
+        "healthcare-nursing-jobs": 479,
+        "hospitality-catering-jobs": 288,
+        "pr-advertising-marketing-jobs": 59,
+        "logistics-warehouse-jobs": 542,
+        "teaching-jobs": 664,
+        "trade-construction-jobs": 660,
+        "admin-jobs": 179,
+        "legal-jobs": 160,
+        "creative-design-jobs": 22,
+        "graduate-jobs": 119,
+        "retail-jobs": 152,
+        "consultancy-jobs": 225,
+        "manufacturing-jobs": 82,
+        "scientific-qa-jobs": 47,
+        "social-work-jobs": 208,
+        "travel-jobs": 44,
+        "energy-oil-gas-jobs": 24,
+        "property-jobs": 34,
+        "charity-voluntary-jobs": 14,
+        "domestic-help-cleaning-jobs": 258,
+        "maintenance-jobs": 63,
+        "part-time-jobs": 84,
+        "other-general-jobs": 4,
+        "unknown": 0
+      },
+      "salary_histogram": {
+        "30000": 1165,
+        "60000": 329,
+        "50000": 493,
+        "70000": 571,
+        "40000": 770,
+        "20000": 1141,
+        "10000": 79
+      },
+      "top_companies": [
+        {
+          "canonical_name": "AECOM",
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 177
+        },
+        {
+          "canonical_name": "Stantec",
+          "count": 113,
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "canonical_name": "Appen",
+          "count": 108,
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "count": 86,
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "Jacobs"
+        },
+        {
+          "canonical_name": "Amentum",
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 84
+        }
+      ]
+    },
+    "South West": {
+      "where": "South West England",
+      "total_vacancies": 32975,
+      "by_category": {
+        "accounting-finance-jobs": 932,
+        "it-jobs": 2446,
+        "sales-jobs": 1728,
+        "customer-services-jobs": 515,
+        "engineering-jobs": 5385,
+        "hr-jobs": 278,
+        "healthcare-nursing-jobs": 2696,
+        "hospitality-catering-jobs": 1842,
+        "pr-advertising-marketing-jobs": 225,
+        "logistics-warehouse-jobs": 1907,
+        "teaching-jobs": 3466,
+        "trade-construction-jobs": 2383,
+        "admin-jobs": 871,
+        "legal-jobs": 492,
+        "creative-design-jobs": 90,
+        "graduate-jobs": 321,
+        "retail-jobs": 972,
+        "consultancy-jobs": 412,
+        "manufacturing-jobs": 717,
+        "scientific-qa-jobs": 231,
+        "social-work-jobs": 2119,
+        "travel-jobs": 169,
+        "energy-oil-gas-jobs": 94,
+        "property-jobs": 139,
+        "charity-voluntary-jobs": 54,
+        "domestic-help-cleaning-jobs": 1680,
+        "maintenance-jobs": 355,
+        "part-time-jobs": 436,
+        "other-general-jobs": 20,
+        "unknown": 0
+      },
+      "salary_histogram": {
+        "10000": 687,
+        "20000": 5520,
+        "60000": 1203,
+        "30000": 5873,
+        "40000": 3450,
+        "50000": 2037,
+        "70000": 1972
+      },
+      "top_companies": [
+        {
+          "canonical_name": "AECOM",
+          "count": 286,
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "Stantec",
+          "count": 225
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "canonical_name": "Appen",
+          "count": 168
+        },
+        {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "count": 168,
+          "canonical_name": "Amentum"
+        },
+        {
+          "canonical_name": "Agincare Group",
+          "count": 167,
+          "__CLASS__": "Adzuna::API::Response::Company"
+        }
+      ]
+    }
+  }
+}
